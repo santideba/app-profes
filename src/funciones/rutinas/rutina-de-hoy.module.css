@@ -1,0 +1,7 @@
+.lista { margin: 2rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--linea); }
+.lista li { padding: 1.25rem 0; border-bottom: 1px solid var(--linea); }
+.lista h3 { margin: 0; font-size: 1.1875rem; line-height: 1.3; }
+
+/* Es lo que se busca de reojo entre serie y serie: va más grande que el resto. */
+.cuanto { margin-top: .25rem; font-size: 1.375rem; font-weight: 650; line-height: 1.3; color: var(--acento); }
+.detalle { margin-top: .25rem; color: var(--suave); }
