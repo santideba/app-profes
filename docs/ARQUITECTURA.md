@@ -44,5 +44,5 @@ supabase/
 ## Colores
 
 El profe elige un color, un realce y un tipo de fondo. El sistema calcula el resto para
-que siempre se lea (contraste de 4,5 o más). La lógica está probada en Python en
-`docs/referencia/colores.py`: hay que pasarla a TypeScript con sus pruebas y borrar ese archivo.
+que siempre se lea (contraste de 4,5 o más). Está en
+`src/funciones/marca/colores.ts`, con sus pruebas.

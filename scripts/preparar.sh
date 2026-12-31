@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")/.."
 for p in node gh; do command -v $p >/dev/null || { echo "Falta instalar: $p. Mirá el README."; exit 1; }; done
-gh auth status >/dev/null 2>&1 || { echo "Primero iniciá sesión: gh auth login"; exit 1; }
+gh auth status >/dev/null 2>&1 || { echo "Primero iniciá sesión: gh auth login --web --git-protocol https --scopes workflow"; exit 1; }
 
 git config core.hooksPath .githooks
 git config pull.ff only

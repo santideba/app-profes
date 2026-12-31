@@ -3,6 +3,7 @@
 En este proyecto trabajan dos personas, Santiago y Toto, cada una con su Claude. No son
 programadores: explicales en español rioplatense, corto y sin jerga.
 
+@AGENTS.md
 @docs/COMO-TRABAJAMOS.md
 @docs/PRODUCTO.md
 @docs/ARQUITECTURA.md

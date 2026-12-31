@@ -16,10 +16,18 @@ La app no cobra ni procesa pagos entre profes y alumnos.
 Hace falta [Node](https://nodejs.org) (la versión de `.nvmrc`) y [GitHub CLI](https://cli.github.com).
 
 ```bash
-gh auth login
+gh auth login --web --git-protocol https --scopes workflow
 gh repo clone santideba/app-profes
 cd app-profes
 bash scripts/preparar.sh
 ```
 
 Después abrí la carpeta con Claude Code y escribí `/empezar`.
+
+## Verla andando
+
+```bash
+npm run dev
+```
+
+Abrir http://localhost:3000. `npm run revisar` corre los mismos controles que GitHub.

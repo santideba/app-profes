@@ -1,6 +1,7 @@
 # Producto
 
-Para entrenadores presenciales y a distancia. Tiene que ser simple: si una función no
+Como Shopify, pero para profes de gimnasio: un solo sistema, y cada profe con su propia app,
+su dirección y su marca. Para entrenadores presenciales y a distancia. Tiene que ser simple: si una función no
 le ahorra tiempo al profe o no le sirve al alumno, no va.
 
 ## Reglas que no se negocian
