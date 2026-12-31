@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+while read -r _ _ destino anterior; do
+  # Se permite solo la primera subida, cuando main todavía no existe en GitHub.
+  if [ "$destino" = refs/heads/main ] && ! [[ "$anterior" =~ ^0+$ ]]; then
+    echo "A main se entra con un pull request aprobado por el otro. Usá /entregar."; exit 1
+  fi
+done
+exit 0

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/estado.sh\"", "timeout": 25 }] }
+    ]
+  },
+  "permissions": {
+    "ask": ["Bash(gh pr merge:*)", "Bash(gh pr review:*)", "Bash(gh pr close:*)"],
+    "deny": [
+      "Bash(git push --force:*)", "Bash(git push -f:*)", "Bash(git push origin main:*)",
+      "Bash(git commit --no-verify:*)", "Bash(git push --no-verify:*)",
+      "Read(./.env)", "Read(./.env.local)"
+    ]
+  }
+}
